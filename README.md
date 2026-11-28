@@ -1,5 +1,4 @@
 Hi,
-My name is Vignesh Aithal.
 I have won 8/20+ hackathons.
 
 My Projects so far,
